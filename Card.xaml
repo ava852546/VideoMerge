@@ -1,0 +1,29 @@
+<Border xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ CornerRadius="14" Padding="18,16,18,13" Background="White" BorderThickness="1" BorderBrush="#DEE4ED" AllowDrop="True">
+ <Grid>
+  <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="*"/></Grid.RowDefinitions>
+  <DockPanel>
+   <Border Name="Badge" CornerRadius="8" Width="29" Height="29" VerticalAlignment="Center">
+    <TextBlock Name="Num" FontWeight="Bold" FontSize="16" Foreground="White" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+   </Border>
+   <Button Name="Pick" DockPanel.Dock="Right"/>
+   <TextBlock Name="Heading" FontSize="18" VerticalAlignment="Center" FontWeight="Bold" Margin="10,0,0,0"/>
+  </DockPanel>
+  <Button Grid.Row="1" Name="DropBox" Margin="0,13,0,10" BorderThickness="1" Padding="0" Height="84">
+   <Grid Name="Inside">
+    <Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition/></Grid.ColumnDefinitions>
+    <Grid Width="58" Margin="0,0,12,0">
+     <Path Name="Drawing" StrokeThickness="2.3" StrokeLineJoin="Round" StrokeStartLineCap="Round" StrokeEndLineCap="Round"
+       VerticalAlignment="Center" HorizontalAlignment="Center"/>
+     <Border ClipToBounds="True" VerticalAlignment="Center"><Image Name="Thumb" Width="58" Height="44" Stretch="Uniform"/></Border>
+    </Grid>
+    <StackPanel Grid.Column="1" VerticalAlignment="Center">
+     <TextBlock Name="FileLabel" FontSize="15" FontWeight="SemiBold" TextTrimming="CharacterEllipsis"/>
+     <TextBlock Name="FileInfo" FontSize="13" Margin="0,5,0,0" Foreground="#57667E" FontWeight="Normal" TextTrimming="CharacterEllipsis"/>
+    </StackPanel>
+   </Grid>
+  </Button>
+  <UniformGrid Name="Fields" Grid.Row="2" Columns="1" Rows="6"/>
+ </Grid>
+</Border>
