@@ -25,3 +25,7 @@ Windows 10 或 11，建議使用 .NET Framework 4.8。需有 ffmpeg.exe 和 ffpr
     .\build.ps1
 
 完成後會產生 VideoMerge.exe。程式的圖示與介面都已嵌入執行檔。
+
+## 程式介面
+
+![程式介面](Preview.png)
